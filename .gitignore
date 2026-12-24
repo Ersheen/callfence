@@ -1,0 +1,7 @@
+raw/
+*.db*
+*.exe
+.env
+coverage.out
+coverage
+demo-output/
